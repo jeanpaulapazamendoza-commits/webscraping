@@ -1,12 +1,12 @@
 {
-  "generado": "2026-11-28T14:11:21",
+  "generado": "2026-11-28T16:56:07",
   "ultimo_dia": "2026-11-28",
-  "hora_de_la_foto": "14:11",
+  "hora_de_la_foto": "16:55",
   "dias_con_dato": 168,
   "primer_dia": "2026-05-27",
-  "filas": 657127,
+  "filas": 657197,
   "productos": 6177,
-  "productos_ultimo_dia": 4936,
+  "productos_ultimo_dia": 5006,
   "productos_dia_anterior": 5175,
   "atraso_dias": 0,
   "dias_faltantes": [
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1450,
+      "productos": 1454,
       "categorias": 76
     },
     "plazavea": {
@@ -39,7 +39,7 @@
       "categorias": 70
     },
     "tottus": {
-      "productos": 471,
+      "productos": 537,
       "categorias": 53
     },
     "wong": {
@@ -55,7 +55,7 @@
     "targets": 105,
     "exitosos": 100,
     "fallidos": 5,
-    "salvados_a_reintento": 1,
+    "salvados_a_reintento": 0,
     "fallos": [
       {
         "cadena": "tottus",
@@ -83,13 +83,7 @@
         "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG34298/Broaster-y-Piqueos"
       }
     ],
-    "reintentos": [
-      {
-        "cadena": "plazavea",
-        "categoria": "frutas",
-        "intentos": 2
-      }
-    ],
+    "reintentos": [],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
