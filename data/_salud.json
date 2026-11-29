@@ -1,13 +1,13 @@
 {
-  "generado": "2026-11-28T18:59:39",
-  "ultimo_dia": "2026-11-28",
-  "hora_de_la_foto": "18:59",
-  "dias_con_dato": 168,
+  "generado": "2026-11-29T14:36:42",
+  "ultimo_dia": "2026-11-29",
+  "hora_de_la_foto": "14:36",
+  "dias_con_dato": 169,
   "primer_dia": "2026-05-27",
-  "filas": 657230,
-  "productos": 6177,
-  "productos_ultimo_dia": 5039,
-  "productos_dia_anterior": 5175,
+  "filas": 662463,
+  "productos": 6180,
+  "productos_ultimo_dia": 5233,
+  "productos_dia_anterior": 5039,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1459,
+      "productos": 1446,
       "categorias": 76
     },
     "plazavea": {
@@ -39,11 +39,11 @@
       "categorias": 70
     },
     "tottus": {
-      "productos": 562,
-      "categorias": 54
+      "productos": 768,
+      "categorias": 56
     },
     "wong": {
-      "productos": 1696,
+      "productos": 1697,
       "categorias": 77
     }
   },
@@ -53,37 +53,17 @@
   ],
   "corrida": {
     "targets": 105,
-    "exitosos": 100,
-    "fallidos": 5,
-    "salvados_a_reintento": 0,
-    "fallos": [
+    "exitosos": 105,
+    "fallidos": 0,
+    "salvados_a_reintento": 1,
+    "fallos": [],
+    "reintentos": [
       {
-        "cadena": "tottus",
-        "categoria": "chorizos-especiales-catg36873",
-        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG36873/Especiales"
-      },
-      {
-        "cadena": "tottus",
-        "categoria": "porterhouse-angus-choice",
-        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17674/Porterhouse-Angus-Choice"
-      },
-      {
-        "cadena": "tottus",
-        "categoria": "uruguaya",
-        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17673/Uruguaya"
-      },
-      {
-        "cadena": "tottus",
-        "categoria": "carnes-regionales",
-        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG10157/Carnes-Regionales"
-      },
-      {
-        "cadena": "tottus",
-        "categoria": "pollo-broaster",
-        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG34298/Broaster-y-Piqueos"
+        "cadena": "plazavea",
+        "categoria": "frutas",
+        "intentos": 2
       }
     ],
-    "reintentos": [],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
