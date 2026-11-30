@@ -1,4 +1,4 @@
-generado: '2026-11-23T17:32:33'
+generado: '2026-11-30T18:59:56'
 nota: 'Generado por descubrir.py desde categorias.yaml. No editar a mano. El orden importa: scrape_all se queda con la primera aparición de cada producto y los nodos finos van primero.'
 targets:
 - supermercado: metro
@@ -254,6 +254,11 @@ targets:
 - supermercado: tottus
   nivel: 3
   familia: preparados
+  slug: comidas-congeladas
+  url: https://www.tottus.com.pe/tottus-pe/lista/CATG17532/Comidas-Congeladas
+- supermercado: tottus
+  nivel: 3
+  familia: preparados
   slug: listo-para-calentar-platos-preparados
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG17530/Platos-Preparados
 - supermercado: tottus
@@ -401,6 +406,11 @@ targets:
   familia: preparados
   slug: ajies-y-cremas
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG16807/Ajies-y-Cremas
+- supermercado: tottus
+  nivel: 2
+  familia: preparados
+  slug: comidas-listas-congeladas
+  url: https://www.tottus.com.pe/tottus-pe/lista/CATG17531/Comidas-Listas-Congeladas
 - supermercado: tottus
   nivel: 2
   familia: preparados
