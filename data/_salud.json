@@ -1,13 +1,13 @@
 {
-  "generado": "2026-11-29T14:36:42",
-  "ultimo_dia": "2026-11-29",
-  "hora_de_la_foto": "14:36",
-  "dias_con_dato": 169,
+  "generado": "2026-11-30T19:23:12",
+  "ultimo_dia": "2026-11-30",
+  "hora_de_la_foto": "19:23",
+  "dias_con_dato": 170,
   "primer_dia": "2026-05-27",
-  "filas": 662463,
-  "productos": 6180,
-  "productos_ultimo_dia": 5233,
-  "productos_dia_anterior": 5039,
+  "filas": 667614,
+  "productos": 6182,
+  "productos_ultimo_dia": 5151,
+  "productos_dia_anterior": 5233,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,19 +31,19 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1446,
+      "productos": 1421,
       "categorias": 76
     },
     "plazavea": {
-      "productos": 1322,
+      "productos": 1323,
       "categorias": 70
     },
     "tottus": {
-      "productos": 768,
-      "categorias": 56
+      "productos": 721,
+      "categorias": 57
     },
     "wong": {
-      "productos": 1697,
+      "productos": 1686,
       "categorias": 77
     }
   },
@@ -52,18 +52,12 @@
     "faltan 18 día(s) en el histórico"
   ],
   "corrida": {
-    "targets": 105,
-    "exitosos": 105,
+    "targets": 107,
+    "exitosos": 107,
     "fallidos": 0,
-    "salvados_a_reintento": 1,
+    "salvados_a_reintento": 0,
     "fallos": [],
-    "reintentos": [
-      {
-        "cadena": "plazavea",
-        "categoria": "frutas",
-        "intentos": 2
-      }
-    ],
+    "reintentos": [],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
