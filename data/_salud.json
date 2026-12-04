@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-03T08:53:06",
-  "ultimo_dia": "2026-12-03",
-  "hora_de_la_foto": "08:53",
-  "dias_con_dato": 173,
+  "generado": "2026-12-04T14:57:44",
+  "ultimo_dia": "2026-12-04",
+  "hora_de_la_foto": "14:56",
+  "dias_con_dato": 174,
   "primer_dia": "2026-05-27",
-  "filas": 682819,
-  "productos": 6207,
-  "productos_ultimo_dia": 5165,
-  "productos_dia_anterior": 5143,
+  "filas": 687678,
+  "productos": 6219,
+  "productos_ultimo_dia": 4859,
+  "productos_dia_anterior": 5165,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,20 +31,20 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1428,
+      "productos": 1443,
       "categorias": 76
     },
     "plazavea": {
-      "productos": 1302,
-      "categorias": 70
+      "productos": 1298,
+      "categorias": 71
     },
     "tottus": {
-      "productos": 763,
+      "productos": 792,
       "categorias": 57
     },
     "wong": {
-      "productos": 1672,
-      "categorias": 77
+      "productos": 1326,
+      "categorias": 65
     }
   },
   "problemas": [],
@@ -53,10 +53,16 @@
   ],
   "corrida": {
     "targets": 107,
-    "exitosos": 107,
-    "fallidos": 0,
+    "exitosos": 106,
+    "fallidos": 1,
     "salvados_a_reintento": 0,
-    "fallos": [],
+    "fallos": [
+      {
+        "cadena": "wong",
+        "categoria": "verduras",
+        "error": "HTTPSConnectionPool(host='www.wong.pe', port=443): Max retries exceeded with url: /api/catalog_system/pub/products/search/frutas-y-verduras/verduras?_from=300&_to=349 (Caused by ResponseError('too many 503 error responses'))"
+      }
+    ],
     "reintentos": [],
     "etapas": [
       {
