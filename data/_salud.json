@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-04T14:57:44",
+  "generado": "2026-12-04T17:12:48",
   "ultimo_dia": "2026-12-04",
-  "hora_de_la_foto": "14:56",
+  "hora_de_la_foto": "17:12",
   "dias_con_dato": 174,
   "primer_dia": "2026-05-27",
-  "filas": 687678,
+  "filas": 688044,
   "productos": 6219,
-  "productos_ultimo_dia": 4859,
+  "productos_ultimo_dia": 5225,
   "productos_dia_anterior": 5165,
   "atraso_dias": 0,
   "dias_faltantes": [
@@ -39,12 +39,12 @@
       "categorias": 71
     },
     "tottus": {
-      "productos": 792,
+      "productos": 801,
       "categorias": 57
     },
     "wong": {
-      "productos": 1326,
-      "categorias": 65
+      "productos": 1683,
+      "categorias": 77
     }
   },
   "problemas": [],
@@ -58,9 +58,9 @@
     "salvados_a_reintento": 0,
     "fallos": [
       {
-        "cadena": "wong",
-        "categoria": "verduras",
-        "error": "HTTPSConnectionPool(host='www.wong.pe', port=443): Max retries exceeded with url: /api/catalog_system/pub/products/search/frutas-y-verduras/verduras?_from=300&_to=349 (Caused by ResponseError('too many 503 error responses'))"
+        "cadena": "tottus",
+        "categoria": "granadillas-tunas-y-pitahayas",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG16992/Granadillas--Tunas-y-Pitahayas"
       }
     ],
     "reintentos": [],
