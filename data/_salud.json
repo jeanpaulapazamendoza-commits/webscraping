@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-04T20:22:02",
-  "ultimo_dia": "2026-12-04",
-  "hora_de_la_foto": "20:21",
-  "dias_con_dato": 174,
+  "generado": "2026-12-05T14:33:23",
+  "ultimo_dia": "2026-12-05",
+  "hora_de_la_foto": "14:33",
+  "dias_con_dato": 175,
   "primer_dia": "2026-05-27",
-  "filas": 688052,
-  "productos": 6219,
-  "productos_ultimo_dia": 5233,
-  "productos_dia_anterior": 5165,
+  "filas": 693280,
+  "productos": 6220,
+  "productos_ultimo_dia": 5228,
+  "productos_dia_anterior": 5233,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1447,
+      "productos": 1436,
       "categorias": 76
     },
     "plazavea": {
@@ -39,11 +39,11 @@
       "categorias": 71
     },
     "tottus": {
-      "productos": 803,
+      "productos": 808,
       "categorias": 57
     },
     "wong": {
-      "productos": 1685,
+      "productos": 1686,
       "categorias": 77
     }
   },
@@ -53,16 +53,10 @@
   ],
   "corrida": {
     "targets": 107,
-    "exitosos": 106,
-    "fallidos": 1,
+    "exitosos": 107,
+    "fallidos": 0,
     "salvados_a_reintento": 0,
-    "fallos": [
-      {
-        "cadena": "tottus",
-        "categoria": "granadillas-tunas-y-pitahayas",
-        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG16992/Granadillas--Tunas-y-Pitahayas"
-      }
-    ],
+    "fallos": [],
     "reintentos": [],
     "etapas": [
       {
