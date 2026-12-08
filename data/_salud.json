@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-06T14:33:52",
-  "ultimo_dia": "2026-12-06",
-  "hora_de_la_foto": "14:33",
-  "dias_con_dato": 176,
+  "generado": "2026-12-07T19:49:25",
+  "ultimo_dia": "2026-12-07",
+  "hora_de_la_foto": "19:49",
+  "dias_con_dato": 177,
   "primer_dia": "2026-05-27",
-  "filas": 698528,
-  "productos": 6225,
-  "productos_ultimo_dia": 5248,
-  "productos_dia_anterior": 5228,
+  "filas": 703676,
+  "productos": 6227,
+  "productos_ultimo_dia": 5148,
+  "productos_dia_anterior": 5248,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1435,
+      "productos": 1393,
       "categorias": 76
     },
     "plazavea": {
@@ -39,11 +39,11 @@
       "categorias": 71
     },
     "tottus": {
-      "productos": 829,
+      "productos": 790,
       "categorias": 57
     },
     "wong": {
-      "productos": 1685,
+      "productos": 1666,
       "categorias": 77
     }
   },
@@ -55,9 +55,15 @@
     "targets": 107,
     "exitosos": 107,
     "fallidos": 0,
-    "salvados_a_reintento": 0,
+    "salvados_a_reintento": 1,
     "fallos": [],
-    "reintentos": [],
+    "reintentos": [
+      {
+        "cadena": "wong",
+        "categoria": "comidas",
+        "intentos": 2
+      }
+    ],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
