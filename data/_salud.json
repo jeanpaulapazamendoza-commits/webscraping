@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-08T01:18:41",
-  "ultimo_dia": "2026-12-08",
-  "hora_de_la_foto": "01:18",
-  "dias_con_dato": 178,
+  "generado": "2026-12-09T20:48:13",
+  "ultimo_dia": "2026-12-09",
+  "hora_de_la_foto": "20:48",
+  "dias_con_dato": 179,
   "primer_dia": "2026-05-27",
-  "filas": 708830,
-  "productos": 6229,
-  "productos_ultimo_dia": 5154,
-  "productos_dia_anterior": 5148,
+  "filas": 714045,
+  "productos": 6254,
+  "productos_ultimo_dia": 5215,
+  "productos_dia_anterior": 5154,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,19 +31,19 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1395,
+      "productos": 1400,
       "categorias": 76
     },
     "plazavea": {
-      "productos": 1300,
+      "productos": 1298,
       "categorias": 71
     },
     "tottus": {
-      "productos": 802,
+      "productos": 834,
       "categorias": 57
     },
     "wong": {
-      "productos": 1657,
+      "productos": 1683,
       "categorias": 77
     }
   },
@@ -55,9 +55,15 @@
     "targets": 107,
     "exitosos": 107,
     "fallidos": 0,
-    "salvados_a_reintento": 0,
+    "salvados_a_reintento": 1,
     "fallos": [],
-    "reintentos": [],
+    "reintentos": [
+      {
+        "cadena": "wong",
+        "categoria": "frutas",
+        "intentos": 2
+      }
+    ],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
