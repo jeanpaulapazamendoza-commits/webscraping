@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-10T00:17:02",
-  "ultimo_dia": "2026-12-10",
-  "hora_de_la_foto": "00:16",
-  "dias_con_dato": 180,
+  "generado": "2026-12-11T02:20:25",
+  "ultimo_dia": "2026-12-11",
+  "hora_de_la_foto": "02:20",
+  "dias_con_dato": 181,
   "primer_dia": "2026-05-27",
-  "filas": 719255,
-  "productos": 6254,
-  "productos_ultimo_dia": 5210,
-  "productos_dia_anterior": 5215,
+  "filas": 724462,
+  "productos": 6261,
+  "productos_ultimo_dia": 5207,
+  "productos_dia_anterior": 5210,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1401,
+      "productos": 1414,
       "categorias": 76
     },
     "plazavea": {
@@ -39,11 +39,11 @@
       "categorias": 71
     },
     "tottus": {
-      "productos": 825,
+      "productos": 821,
       "categorias": 57
     },
     "wong": {
-      "productos": 1684,
+      "productos": 1672,
       "categorias": 77
     }
   },
@@ -53,11 +53,28 @@
   ],
   "corrida": {
     "targets": 107,
-    "exitosos": 107,
-    "fallidos": 0,
-    "salvados_a_reintento": 0,
-    "fallos": [],
-    "reintentos": [],
+    "exitosos": 106,
+    "fallidos": 1,
+    "salvados_a_reintento": 2,
+    "fallos": [
+      {
+        "cadena": "tottus",
+        "categoria": "uruguaya",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17673/Uruguaya"
+      }
+    ],
+    "reintentos": [
+      {
+        "cadena": "plazavea",
+        "categoria": "frutas",
+        "intentos": 2
+      },
+      {
+        "cadena": "plazavea",
+        "categoria": "res",
+        "intentos": 2
+      }
+    ],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
