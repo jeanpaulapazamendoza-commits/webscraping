@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-14T00:20:39",
-  "ultimo_dia": "2026-12-14",
-  "hora_de_la_foto": "00:20",
-  "dias_con_dato": 184,
+  "generado": "2026-12-15T03:58:37",
+  "ultimo_dia": "2026-12-15",
+  "hora_de_la_foto": "03:58",
+  "dias_con_dato": 185,
   "primer_dia": "2026-05-27",
-  "filas": 740420,
-  "productos": 6292,
-  "productos_ultimo_dia": 5218,
-  "productos_dia_anterior": 5315,
+  "filas": 745566,
+  "productos": 6303,
+  "productos_ultimo_dia": 5146,
+  "productos_dia_anterior": 5218,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1447,
+      "productos": 1435,
       "categorias": 76
     },
     "plazavea": {
@@ -39,11 +39,11 @@
       "categorias": 72
     },
     "tottus": {
-      "productos": 787,
+      "productos": 742,
       "categorias": 57
     },
     "wong": {
-      "productos": 1674,
+      "productos": 1659,
       "categorias": 77
     }
   },
@@ -55,9 +55,15 @@
     "targets": 107,
     "exitosos": 107,
     "fallidos": 0,
-    "salvados_a_reintento": 0,
+    "salvados_a_reintento": 1,
     "fallos": [],
-    "reintentos": [],
+    "reintentos": [
+      {
+        "cadena": "wong",
+        "categoria": "hamburguesas-y-apanados",
+        "intentos": 2
+      }
+    ],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
