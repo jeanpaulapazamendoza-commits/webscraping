@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-15T03:58:37",
-  "ultimo_dia": "2026-12-15",
-  "hora_de_la_foto": "03:58",
-  "dias_con_dato": 185,
+  "generado": "2026-12-16T00:19:27",
+  "ultimo_dia": "2026-12-16",
+  "hora_de_la_foto": "00:19",
+  "dias_con_dato": 186,
   "primer_dia": "2026-05-27",
-  "filas": 745566,
-  "productos": 6303,
-  "productos_ultimo_dia": 5146,
-  "productos_dia_anterior": 5218,
+  "filas": 750749,
+  "productos": 6323,
+  "productos_ultimo_dia": 5183,
+  "productos_dia_anterior": 5146,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,19 +31,19 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1435,
+      "productos": 1445,
       "categorias": 76
     },
     "plazavea": {
-      "productos": 1310,
+      "productos": 1318,
       "categorias": 72
     },
     "tottus": {
-      "productos": 742,
-      "categorias": 57
+      "productos": 763,
+      "categorias": 51
     },
     "wong": {
-      "productos": 1659,
+      "productos": 1657,
       "categorias": 77
     }
   },
@@ -53,17 +53,57 @@
   ],
   "corrida": {
     "targets": 107,
-    "exitosos": 107,
-    "fallidos": 0,
-    "salvados_a_reintento": 1,
-    "fallos": [],
-    "reintentos": [
+    "exitosos": 98,
+    "fallidos": 9,
+    "salvados_a_reintento": 0,
+    "fallos": [
       {
-        "cadena": "wong",
-        "categoria": "hamburguesas-y-apanados",
-        "intentos": 2
+        "cadena": "tottus",
+        "categoria": "arma-tu-parrilla-cerdo",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17692/Cerdo"
+      },
+      {
+        "cadena": "tottus",
+        "categoria": "chorizos-especiales-catg36874",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG36874/Chorizos-Especiales"
+      },
+      {
+        "cadena": "tottus",
+        "categoria": "chorizos-parrilleros-catg17696",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17696/Chorizos-Parrilleros"
+      },
+      {
+        "cadena": "tottus",
+        "categoria": "hamburguesas",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17695/Hamburguesas"
+      },
+      {
+        "cadena": "tottus",
+        "categoria": "pescados-y-mariscos",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17694/Pescados-y-Mariscos"
+      },
+      {
+        "cadena": "tottus",
+        "categoria": "arma-tu-parrilla-pollo",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17691/Pollo"
+      },
+      {
+        "cadena": "tottus",
+        "categoria": "arma-tu-parrilla-res",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17690/Res"
+      },
+      {
+        "cadena": "tottus",
+        "categoria": "carnes-regionales",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG10157/Carnes-Regionales"
+      },
+      {
+        "cadena": "tottus",
+        "categoria": "arma-tu-parrilla",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG16923/Arma-Tu-Parrilla"
       }
     ],
+    "reintentos": [],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
