@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-20T11:25:25",
+  "generado": "2026-12-20T13:53:01",
   "ultimo_dia": "2026-12-20",
-  "hora_de_la_foto": "11:25",
+  "hora_de_la_foto": "13:51",
   "dias_con_dato": 190,
   "primer_dia": "2026-05-27",
-  "filas": 772081,
+  "filas": 772110,
   "productos": 6402,
-  "productos_ultimo_dia": 5279,
+  "productos_ultimo_dia": 5308,
   "productos_dia_anterior": 5333,
   "atraso_dias": 0,
   "dias_faltantes": [
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1438,
+      "productos": 1442,
       "categorias": 76
     },
     "plazavea": {
@@ -39,7 +39,7 @@
       "categorias": 72
     },
     "tottus": {
-      "productos": 804,
+      "productos": 829,
       "categorias": 52
     },
     "wong": {
@@ -55,7 +55,7 @@
     "targets": 107,
     "exitosos": 97,
     "fallidos": 10,
-    "salvados_a_reintento": 2,
+    "salvados_a_reintento": 0,
     "fallos": [
       {
         "cadena": "tottus",
@@ -108,18 +108,7 @@
         "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG16923/Arma-Tu-Parrilla"
       }
     ],
-    "reintentos": [
-      {
-        "cadena": "wong",
-        "categoria": "comidas",
-        "intentos": 2
-      },
-      {
-        "cadena": "wong",
-        "categoria": "res-y-otras-carnes",
-        "intentos": 2
-      }
-    ],
+    "reintentos": [],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
