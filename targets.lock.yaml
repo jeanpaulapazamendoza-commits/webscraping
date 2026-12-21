@@ -1,4 +1,4 @@
-generado: '2026-12-15T03:27:39'
+generado: '2026-12-21T15:10:47'
 nota: 'Generado por descubrir.py desde categorias.yaml. No editar a mano. El orden importa: scrape_all se queda con la primera aparición de cada producto y los nodos finos van primero.'
 targets:
 - supermercado: metro
@@ -124,11 +124,6 @@ targets:
 - supermercado: tottus
   nivel: 3
   familia: cerdo
-  slug: arma-tu-parrilla-cerdo
-  url: https://www.tottus.com.pe/tottus-pe/lista/CATG17692/Cerdo
-- supermercado: tottus
-  nivel: 3
-  familia: cerdo
   slug: cerdo-cortes-caseros
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG17681/Cortes-Caseros
 - supermercado: tottus
@@ -151,16 +146,6 @@ targets:
   familia: chorizos
   slug: chorizos-especiales-catg36873
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG36873/Especiales
-- supermercado: tottus
-  nivel: 3
-  familia: chorizos
-  slug: chorizos-especiales-catg36874
-  url: https://www.tottus.com.pe/tottus-pe/lista/CATG36874/Chorizos-Especiales
-- supermercado: tottus
-  nivel: 3
-  familia: chorizos
-  slug: chorizos-parrilleros-catg17696
-  url: https://www.tottus.com.pe/tottus-pe/lista/CATG17696/Chorizos-Parrilleros
 - supermercado: tottus
   nivel: 3
   familia: chorizos
@@ -203,11 +188,6 @@ targets:
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG16986/Platanos--Papayas--Pinas-y-Tropicales
 - supermercado: tottus
   nivel: 3
-  familia: parrilla
-  slug: hamburguesas
-  url: https://www.tottus.com.pe/tottus-pe/lista/CATG17695/Hamburguesas
-- supermercado: tottus
-  nivel: 3
   familia: pavo
   slug: entero
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG17685/Entero
@@ -218,24 +198,9 @@ targets:
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG17686/Cortes-caseros
 - supermercado: tottus
   nivel: 3
-  familia: pescados
-  slug: pescados-y-mariscos
-  url: https://www.tottus.com.pe/tottus-pe/lista/CATG17694/Pescados-y-Mariscos
-- supermercado: tottus
-  nivel: 3
-  familia: pollo
-  slug: arma-tu-parrilla-pollo
-  url: https://www.tottus.com.pe/tottus-pe/lista/CATG17691/Pollo
-- supermercado: tottus
-  nivel: 3
   familia: pollo
   slug: cortes-congelados
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG43441/Cortes-Congelados
-- supermercado: tottus
-  nivel: 3
-  familia: pollo
-  slug: cortes-light
-  url: https://www.tottus.com.pe/tottus-pe/lista/CATG17677/Cortes-Light
 - supermercado: tottus
   nivel: 3
   familia: pollo
@@ -269,11 +234,6 @@ targets:
 - supermercado: tottus
   nivel: 3
   familia: res
-  slug: arma-tu-parrilla-res
-  url: https://www.tottus.com.pe/tottus-pe/lista/CATG17690/Res
-- supermercado: tottus
-  nivel: 3
-  familia: res
   slug: black
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG17671/Black-
 - supermercado: tottus
@@ -296,11 +256,6 @@ targets:
   familia: res
   slug: porterhouse-angus-choice
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG17674/Porterhouse-Angus-Choice
-- supermercado: tottus
-  nivel: 3
-  familia: res
-  slug: uruguaya
-  url: https://www.tottus.com.pe/tottus-pe/lista/CATG17673/Uruguaya
 - supermercado: tottus
   nivel: 3
   familia: res
@@ -369,18 +324,8 @@ targets:
 - supermercado: tottus
   nivel: 2
   familia: otros
-  slug: carnes-regionales
-  url: https://www.tottus.com.pe/tottus-pe/lista/CATG10157/Carnes-Regionales
-- supermercado: tottus
-  nivel: 2
-  familia: otros
   slug: jugos
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG16996/Jugos
-- supermercado: tottus
-  nivel: 2
-  familia: parrilla
-  slug: arma-tu-parrilla
-  url: https://www.tottus.com.pe/tottus-pe/lista/CATG16923/Arma-Tu-Parrilla
 - supermercado: tottus
   nivel: 2
   familia: pavo
