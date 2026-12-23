@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-22T18:34:33",
-  "ultimo_dia": "2026-12-22",
-  "hora_de_la_foto": "18:34",
-  "dias_con_dato": 192,
+  "generado": "2026-12-23T13:15:31",
+  "ultimo_dia": "2026-12-23",
+  "hora_de_la_foto": "13:15",
+  "dias_con_dato": 193,
   "primer_dia": "2026-05-27",
-  "filas": 782597,
-  "productos": 6420,
-  "productos_ultimo_dia": 5258,
-  "productos_dia_anterior": 5224,
+  "filas": 787820,
+  "productos": 6428,
+  "productos_ultimo_dia": 5223,
+  "productos_dia_anterior": 5258,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,19 +31,19 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1423,
+      "productos": 1397,
       "categorias": 76
     },
     "plazavea": {
-      "productos": 1352,
+      "productos": 1338,
       "categorias": 72
     },
     "tottus": {
-      "productos": 811,
-      "categorias": 48
+      "productos": 826,
+      "categorias": 49
     },
     "wong": {
-      "productos": 1672,
+      "productos": 1662,
       "categorias": 77
     }
   },
@@ -53,17 +53,17 @@
   ],
   "corrida": {
     "targets": 96,
-    "exitosos": 95,
-    "fallidos": 1,
-    "salvados_a_reintento": 0,
-    "fallos": [
+    "exitosos": 96,
+    "fallidos": 0,
+    "salvados_a_reintento": 1,
+    "fallos": [],
+    "reintentos": [
       {
-        "cadena": "tottus",
-        "categoria": "menudencias",
-        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17679/Menudencias"
+        "cadena": "metro",
+        "categoria": "chorizos",
+        "intentos": 2
       }
     ],
-    "reintentos": [],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
