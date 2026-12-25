@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-25T15:07:41",
+  "generado": "2026-12-25T18:14:14",
   "ultimo_dia": "2026-12-25",
-  "hora_de_la_foto": "15:06",
+  "hora_de_la_foto": "18:13",
   "dias_con_dato": 195,
   "primer_dia": "2026-05-27",
-  "filas": 798104,
+  "filas": 798105,
   "productos": 6434,
-  "productos_ultimo_dia": 5109,
+  "productos_ultimo_dia": 5110,
   "productos_dia_anterior": 5175,
   "atraso_dias": 0,
   "dias_faltantes": [
@@ -39,7 +39,7 @@
       "categorias": 71
     },
     "tottus": {
-      "productos": 741,
+      "productos": 742,
       "categorias": 49
     },
     "wong": {
