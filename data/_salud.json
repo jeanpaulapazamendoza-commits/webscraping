@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-25T12:59:51",
+  "generado": "2026-12-25T15:07:41",
   "ultimo_dia": "2026-12-25",
-  "hora_de_la_foto": "12:59",
+  "hora_de_la_foto": "15:06",
   "dias_con_dato": 195,
   "primer_dia": "2026-05-27",
-  "filas": 798098,
+  "filas": 798104,
   "productos": 6434,
-  "productos_ultimo_dia": 5103,
+  "productos_ultimo_dia": 5109,
   "productos_dia_anterior": 5175,
   "atraso_dias": 0,
   "dias_faltantes": [
@@ -39,7 +39,7 @@
       "categorias": 71
     },
     "tottus": {
-      "productos": 735,
+      "productos": 741,
       "categorias": 49
     },
     "wong": {
@@ -55,7 +55,7 @@
     "targets": 96,
     "exitosos": 95,
     "fallidos": 1,
-    "salvados_a_reintento": 1,
+    "salvados_a_reintento": 0,
     "fallos": [
       {
         "cadena": "tottus",
@@ -63,13 +63,7 @@
         "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG36873/Especiales"
       }
     ],
-    "reintentos": [
-      {
-        "cadena": "metro",
-        "categoria": "frutas",
-        "intentos": 2
-      }
-    ],
+    "reintentos": [],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
