@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-27T12:34:55",
+  "generado": "2026-12-27T14:08:20",
   "ultimo_dia": "2026-12-27",
-  "hora_de_la_foto": "12:34",
+  "hora_de_la_foto": "14:07",
   "dias_con_dato": 197,
   "primer_dia": "2026-05-27",
-  "filas": 808378,
+  "filas": 808398,
   "productos": 6448,
-  "productos_ultimo_dia": 5128,
+  "productos_ultimo_dia": 5148,
   "productos_dia_anterior": 5145,
   "atraso_dias": 0,
   "dias_faltantes": [
@@ -31,15 +31,15 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1379,
+      "productos": 1383,
       "categorias": 76
     },
     "plazavea": {
-      "productos": 1320,
+      "productos": 1322,
       "categorias": 70
     },
     "tottus": {
-      "productos": 770,
+      "productos": 784,
       "categorias": 49
     },
     "wong": {
@@ -55,7 +55,7 @@
     "targets": 96,
     "exitosos": 95,
     "fallidos": 1,
-    "salvados_a_reintento": 2,
+    "salvados_a_reintento": 0,
     "fallos": [
       {
         "cadena": "tottus",
@@ -63,18 +63,7 @@
         "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG36873/Especiales"
       }
     ],
-    "reintentos": [
-      {
-        "cadena": "plazavea",
-        "categoria": "cerdo",
-        "intentos": 2
-      },
-      {
-        "cadena": "plazavea",
-        "categoria": "res",
-        "intentos": 2
-      }
-    ],
+    "reintentos": [],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
