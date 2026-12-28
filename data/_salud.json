@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-27T17:40:35",
-  "ultimo_dia": "2026-12-27",
-  "hora_de_la_foto": "17:40",
-  "dias_con_dato": 197,
+  "generado": "2026-12-28T16:45:43",
+  "ultimo_dia": "2026-12-28",
+  "hora_de_la_foto": "16:45",
+  "dias_con_dato": 198,
   "primer_dia": "2026-05-27",
-  "filas": 808410,
-  "productos": 6448,
-  "productos_ultimo_dia": 5160,
-  "productos_dia_anterior": 5145,
+  "filas": 813474,
+  "productos": 6452,
+  "productos_ultimo_dia": 5064,
+  "productos_dia_anterior": 5160,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1389,
+      "productos": 1351,
       "categorias": 76
     },
     "plazavea": {
@@ -39,11 +39,11 @@
       "categorias": 70
     },
     "tottus": {
-      "productos": 787,
-      "categorias": 49
+      "productos": 733,
+      "categorias": 50
     },
     "wong": {
-      "productos": 1660,
+      "productos": 1656,
       "categorias": 77
     }
   },
@@ -53,17 +53,22 @@
   ],
   "corrida": {
     "targets": 96,
-    "exitosos": 95,
-    "fallidos": 1,
-    "salvados_a_reintento": 0,
-    "fallos": [
+    "exitosos": 96,
+    "fallidos": 0,
+    "salvados_a_reintento": 2,
+    "fallos": [],
+    "reintentos": [
       {
-        "cadena": "tottus",
-        "categoria": "chorizos-especiales-catg36873",
-        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG36873/Especiales"
+        "cadena": "metro",
+        "categoria": "frutas",
+        "intentos": 2
+      },
+      {
+        "cadena": "wong",
+        "categoria": "verduras",
+        "intentos": 2
       }
     ],
-    "reintentos": [],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
