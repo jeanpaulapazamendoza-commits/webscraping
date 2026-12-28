@@ -1,4 +1,4 @@
-generado: '2026-12-21T15:10:47'
+generado: '2026-12-28T16:27:05'
 nota: 'Generado por descubrir.py desde categorias.yaml. No editar a mano. El orden importa: scrape_all se queda con la primera aparición de cada producto y los nodos finos van primero.'
 targets:
 - supermercado: metro
@@ -104,11 +104,6 @@ targets:
 - supermercado: plazavea
   nivel: 2
   familia: preparados
-  slug: pollo-rostizado
-  url: https://www.plazavea.com.pe/pollo-rostizado-y-comidas-preparadas/pollo-rostizado
-- supermercado: plazavea
-  nivel: 2
-  familia: preparados
   slug: tamales-y-humitas
   url: https://www.plazavea.com.pe/pollo-rostizado-y-comidas-preparadas/tamales-y-humitas
 - supermercado: plazavea
@@ -141,11 +136,6 @@ targets:
   familia: chorizos
   slug: chorizos-especiales-catg34908
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG34908/Especiales
-- supermercado: tottus
-  nivel: 3
-  familia: chorizos
-  slug: chorizos-especiales-catg36873
-  url: https://www.tottus.com.pe/tottus-pe/lista/CATG36873/Especiales
 - supermercado: tottus
   nivel: 3
   familia: chorizos
@@ -204,6 +194,11 @@ targets:
 - supermercado: tottus
   nivel: 3
   familia: pollo
+  slug: cortes-light
+  url: https://www.tottus.com.pe/tottus-pe/lista/CATG17677/Cortes-Light
+- supermercado: tottus
+  nivel: 3
+  familia: pollo
   slug: menudencias
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG17679/Menudencias
 - supermercado: tottus
@@ -256,6 +251,11 @@ targets:
   familia: res
   slug: porterhouse-angus-choice
   url: https://www.tottus.com.pe/tottus-pe/lista/CATG17674/Porterhouse-Angus-Choice
+- supermercado: tottus
+  nivel: 3
+  familia: res
+  slug: uruguaya
+  url: https://www.tottus.com.pe/tottus-pe/lista/CATG17673/Uruguaya
 - supermercado: tottus
   nivel: 3
   familia: res
