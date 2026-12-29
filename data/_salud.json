@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-28T16:45:43",
-  "ultimo_dia": "2026-12-28",
-  "hora_de_la_foto": "16:45",
-  "dias_con_dato": 198,
+  "generado": "2026-12-29T14:08:00",
+  "ultimo_dia": "2026-12-29",
+  "hora_de_la_foto": "14:07",
+  "dias_con_dato": 199,
   "primer_dia": "2026-05-27",
-  "filas": 813474,
-  "productos": 6452,
-  "productos_ultimo_dia": 5064,
-  "productos_dia_anterior": 5160,
+  "filas": 818584,
+  "productos": 6467,
+  "productos_ultimo_dia": 5110,
+  "productos_dia_anterior": 5064,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1351,
+      "productos": 1373,
       "categorias": 76
     },
     "plazavea": {
@@ -39,11 +39,11 @@
       "categorias": 70
     },
     "tottus": {
-      "productos": 733,
+      "productos": 749,
       "categorias": 50
     },
     "wong": {
-      "productos": 1656,
+      "productos": 1664,
       "categorias": 77
     }
   },
@@ -53,22 +53,17 @@
   ],
   "corrida": {
     "targets": 96,
-    "exitosos": 96,
-    "fallidos": 0,
-    "salvados_a_reintento": 2,
-    "fallos": [],
-    "reintentos": [
+    "exitosos": 95,
+    "fallidos": 1,
+    "salvados_a_reintento": 0,
+    "fallos": [
       {
-        "cadena": "metro",
-        "categoria": "frutas",
-        "intentos": 2
-      },
-      {
-        "cadena": "wong",
-        "categoria": "verduras",
-        "intentos": 2
+        "cadena": "tottus",
+        "categoria": "entero",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17685/Entero"
       }
     ],
+    "reintentos": [],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
