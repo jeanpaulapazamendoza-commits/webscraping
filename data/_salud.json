@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-30T13:46:25",
+  "generado": "2026-12-30T15:57:04",
   "ultimo_dia": "2026-12-30",
-  "hora_de_la_foto": "13:46",
+  "hora_de_la_foto": "15:56",
   "dias_con_dato": 200,
   "primer_dia": "2026-05-27",
-  "filas": 823745,
+  "filas": 823769,
   "productos": 6472,
-  "productos_ultimo_dia": 5129,
+  "productos_ultimo_dia": 5153,
   "productos_dia_anterior": 5142,
   "atraso_dias": 0,
   "dias_faltantes": [
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1385,
+      "productos": 1387,
       "categorias": 76
     },
     "plazavea": {
@@ -39,11 +39,11 @@
       "categorias": 70
     },
     "tottus": {
-      "productos": 754,
+      "productos": 775,
       "categorias": 50
     },
     "wong": {
-      "productos": 1666,
+      "productos": 1667,
       "categorias": 77
     }
   },
@@ -55,7 +55,7 @@
     "targets": 96,
     "exitosos": 94,
     "fallidos": 2,
-    "salvados_a_reintento": 2,
+    "salvados_a_reintento": 0,
     "fallos": [
       {
         "cadena": "tottus",
@@ -68,18 +68,7 @@
         "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17677/Cortes-Light"
       }
     ],
-    "reintentos": [
-      {
-        "cadena": "metro",
-        "categoria": "chorizos",
-        "intentos": 2
-      },
-      {
-        "cadena": "plazavea",
-        "categoria": "verduras",
-        "intentos": 2
-      }
-    ],
+    "reintentos": [],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
