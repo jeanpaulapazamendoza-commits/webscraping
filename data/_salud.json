@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-29T18:58:07",
-  "ultimo_dia": "2026-12-29",
-  "hora_de_la_foto": "18:57",
-  "dias_con_dato": 199,
+  "generado": "2026-12-30T13:46:25",
+  "ultimo_dia": "2026-12-30",
+  "hora_de_la_foto": "13:46",
+  "dias_con_dato": 200,
   "primer_dia": "2026-05-27",
-  "filas": 818616,
-  "productos": 6468,
-  "productos_ultimo_dia": 5142,
-  "productos_dia_anterior": 5064,
+  "filas": 823745,
+  "productos": 6472,
+  "productos_ultimo_dia": 5129,
+  "productos_dia_anterior": 5142,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1381,
+      "productos": 1385,
       "categorias": 76
     },
     "plazavea": {
@@ -39,11 +39,11 @@
       "categorias": 70
     },
     "tottus": {
-      "productos": 767,
+      "productos": 754,
       "categorias": 50
     },
     "wong": {
-      "productos": 1670,
+      "productos": 1666,
       "categorias": 77
     }
   },
@@ -53,17 +53,33 @@
   ],
   "corrida": {
     "targets": 96,
-    "exitosos": 95,
-    "fallidos": 1,
-    "salvados_a_reintento": 0,
+    "exitosos": 94,
+    "fallidos": 2,
+    "salvados_a_reintento": 2,
     "fallos": [
       {
         "cadena": "tottus",
         "categoria": "entero",
         "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17685/Entero"
+      },
+      {
+        "cadena": "tottus",
+        "categoria": "cortes-light",
+        "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17677/Cortes-Light"
       }
     ],
-    "reintentos": [],
+    "reintentos": [
+      {
+        "cadena": "metro",
+        "categoria": "chorizos",
+        "intentos": 2
+      },
+      {
+        "cadena": "plazavea",
+        "categoria": "verduras",
+        "intentos": 2
+      }
+    ],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
