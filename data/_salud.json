@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-31T16:05:08",
+  "generado": "2026-12-31T18:55:20",
   "ultimo_dia": "2026-12-31",
-  "hora_de_la_foto": "16:04",
+  "hora_de_la_foto": "18:55",
   "dias_con_dato": 201,
   "primer_dia": "2026-05-27",
-  "filas": 828870,
-  "productos": 6474,
-  "productos_ultimo_dia": 5086,
+  "filas": 828877,
+  "productos": 6475,
+  "productos_ultimo_dia": 5093,
   "productos_dia_anterior": 5168,
   "atraso_dias": 0,
   "dias_faltantes": [
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1363,
+      "productos": 1366,
       "categorias": 76
     },
     "plazavea": {
@@ -39,11 +39,11 @@
       "categorias": 70
     },
     "tottus": {
-      "productos": 734,
+      "productos": 737,
       "categorias": 50
     },
     "wong": {
-      "productos": 1665,
+      "productos": 1666,
       "categorias": 77
     }
   },
