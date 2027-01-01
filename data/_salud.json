@@ -1,12 +1,12 @@
 {
-  "generado": "2027-01-01T14:05:34",
+  "generado": "2027-01-01T16:31:10",
   "ultimo_dia": "2027-01-01",
-  "hora_de_la_foto": "14:05",
+  "hora_de_la_foto": "16:29",
   "dias_con_dato": 202,
   "primer_dia": "2026-05-27",
-  "filas": 833865,
+  "filas": 833882,
   "productos": 6475,
-  "productos_ultimo_dia": 4988,
+  "productos_ultimo_dia": 5005,
   "productos_dia_anterior": 5093,
   "atraso_dias": 0,
   "dias_faltantes": [
@@ -39,7 +39,7 @@
       "categorias": 70
     },
     "tottus": {
-      "productos": 701,
+      "productos": 718,
       "categorias": 49
     },
     "wong": {
@@ -55,7 +55,7 @@
     "targets": 96,
     "exitosos": 94,
     "fallidos": 2,
-    "salvados_a_reintento": 3,
+    "salvados_a_reintento": 0,
     "fallos": [
       {
         "cadena": "tottus",
@@ -68,23 +68,7 @@
         "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17677/Cortes-Light"
       }
     ],
-    "reintentos": [
-      {
-        "cadena": "metro",
-        "categoria": "verduras",
-        "intentos": 2
-      },
-      {
-        "cadena": "wong",
-        "categoria": "aves-y-huevos",
-        "intentos": 2
-      },
-      {
-        "cadena": "wong",
-        "categoria": "comidas",
-        "intentos": 2
-      }
-    ],
+    "reintentos": [],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
