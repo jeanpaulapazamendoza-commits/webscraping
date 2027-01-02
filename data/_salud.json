@@ -1,13 +1,13 @@
 {
-  "generado": "2027-01-01T19:04:53",
-  "ultimo_dia": "2027-01-01",
-  "hora_de_la_foto": "16:29",
-  "dias_con_dato": 202,
+  "generado": "2027-01-02T12:35:38",
+  "ultimo_dia": "2027-01-02",
+  "hora_de_la_foto": "12:35",
+  "dias_con_dato": 203,
   "primer_dia": "2026-05-27",
-  "filas": 833882,
-  "productos": 6475,
-  "productos_ultimo_dia": 5005,
-  "productos_dia_anterior": 5093,
+  "filas": 838859,
+  "productos": 6476,
+  "productos_ultimo_dia": 4977,
+  "productos_dia_anterior": 5005,
   "atraso_dias": 0,
   "dias_faltantes": [
     "2026-05-28",
@@ -31,7 +31,7 @@
   ],
   "por_cadena": {
     "metro": {
-      "productos": 1325,
+      "productos": 1331,
       "categorias": 76
     },
     "plazavea": {
@@ -39,11 +39,11 @@
       "categorias": 70
     },
     "tottus": {
-      "productos": 718,
-      "categorias": 49
+      "productos": 685,
+      "categorias": 48
     },
     "wong": {
-      "productos": 1638,
+      "productos": 1637,
       "categorias": 77
     }
   },
@@ -55,7 +55,7 @@
     "targets": 96,
     "exitosos": 94,
     "fallidos": 2,
-    "salvados_a_reintento": 0,
+    "salvados_a_reintento": 1,
     "fallos": [
       {
         "cadena": "tottus",
@@ -68,7 +68,13 @@
         "error": "La página no es un listado de productos (sin 'pagination'): https://www.tottus.com.pe/tottus-pe/lista/CATG17677/Cortes-Light"
       }
     ],
-    "reintentos": [],
+    "reintentos": [
+      {
+        "cadena": "metro",
+        "categoria": "comidas",
+        "intentos": 2
+      }
+    ],
     "etapas": [
       {
         "etapa": "Exportando a Google Sheets...",
